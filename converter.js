@@ -11,6 +11,10 @@ function convert(amount, conversion) {
     return amount / 0.45359237;
   } else if (conversion === "poundsToKg") {
     return amount * 0.45359237;
+  } else if (conversion === "cToF") {
+    return (amount * 9) / 5 + 32;
+  } else if (conversion === "fToC") {
+    return ((amount - 32) * 5) / 9;
   }
 }
 

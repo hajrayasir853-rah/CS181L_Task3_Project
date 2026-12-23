@@ -6,6 +6,7 @@ A JavaScript utility that converts common units. Made for CS181L Lab 11, Task 3.
 
 - Kilometres and miles
 - Kilograms and pounds
+- Celsius and Fahrenheit
 
 ## How to run
 
