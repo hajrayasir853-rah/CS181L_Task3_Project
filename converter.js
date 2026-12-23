@@ -7,6 +7,10 @@ function convert(amount, conversion) {
     return amount / 1.609344;
   } else if (conversion === "milesToKm") {
     return amount * 1.609344;
+  } else if (conversion === "kgToPounds") {
+    return amount / 0.45359237;
+  } else if (conversion === "poundsToKg") {
+    return amount * 0.45359237;
   }
 }
 
