@@ -1,0 +1,17 @@
+const amountInput = document.getElementById("amount");
+const conversionSelect = document.getElementById("conversion");
+const result = document.getElementById("result");
+
+function convert(amount, conversion) {
+  if (conversion === "kmToMiles") {
+    return amount / 1.609344;
+  } else if (conversion === "milesToKm") {
+    return amount * 1.609344;
+  }
+}
+
+document.getElementById("convertButton").addEventListener("click", function () {
+  const amount = Number(amountInput.value);
+  const answer = convert(amount, conversionSelect.value);
+  result.textContent = "Result: " + answer.toFixed(2);
+});
