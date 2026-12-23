@@ -19,6 +19,11 @@ function convert(amount, conversion) {
 }
 
 document.getElementById("convertButton").addEventListener("click", function () {
+  if (amountInput.value === "") {
+    result.textContent = "Please enter an amount.";
+    return;
+  }
+
   const amount = Number(amountInput.value);
   const answer = convert(amount, conversionSelect.value);
   result.textContent = "Result: " + answer.toFixed(2);
